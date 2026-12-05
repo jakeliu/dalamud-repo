@@ -33,7 +33,7 @@
     "Author":  "jake",
     "Name":  "HousingResultRunner",
     "InternalName":  "HousingResultRunner",
-    "AssemblyVersion":  "0.4.606.0",
+    "AssemblyVersion":  "0.4.607.0",
     "Description":  "Plans housing candidates and assignments, coordinates same-computer clients, performs explicitly armed guarded FC bids, tracks durable bid lifecycles, and records housing evidence.",
     "ApplicableVersion":  "any",
     "Tags":  [
@@ -52,7 +52,7 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/HousingResultRunner/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/HousingResultRunner/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/HousingResultRunner/latest.zip",
-    "LastUpdate":  1796508531,
+    "LastUpdate":  1796508853,
     "IsHide":  false,
     "IsTestingExclusive":  false
 },
