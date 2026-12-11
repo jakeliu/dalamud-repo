@@ -142,7 +142,7 @@
     "Author":  "jake",
     "Name":  "Auto Retainer First Login",
     "InternalName":  "AutoRetainerFirstLogin",
-    "AssemblyVersion":  "1.0.16.0",
+    "AssemblyVersion":  "1.0.17.0",
     "Description":  "Scans the current server, or every world of the chosen data center(s) (NA/EU/JP/OCE, changes data center itself). It verifies each selected world and stable CID list, logs characters in, records them with Auto Retainer, and logs out.",
     "ApplicableVersion":  "any",
     "Tags":  [
@@ -161,7 +161,7 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/AutoRetainerFirstLogin/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/AutoRetainerFirstLogin/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/AutoRetainerFirstLogin/latest.zip",
-    "LastUpdate":  1796959946,
+    "LastUpdate":  1796960144,
     "IsHide":  false,
     "IsTestingExclusive":  false
 }
