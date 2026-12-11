@@ -60,7 +60,7 @@
     "Author":  "jake",
     "Name":  "Enlist Sell Items",
     "InternalName":  "EnlistSellItems",
-    "AssemblyVersion":  "0.7.38.0",
+    "AssemblyVersion":  "0.7.39.0",
     "Description":  "Lists items on the retainer market using AutoRetainer\u0027s post-process hand-shake. Off by default. Tick Enabled and it sells when AutoRetainer visits a retainer; it stops on any problem.",
     "ApplicableVersion":  "any",
     "Tags":  [
@@ -78,7 +78,7 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/EnlistSellItems/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/EnlistSellItems/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/EnlistSellItems/latest.zip",
-    "LastUpdate":  1795306720,
+    "LastUpdate":  1797022789,
     "IsHide":  false,
     "IsTestingExclusive":  false
 },
