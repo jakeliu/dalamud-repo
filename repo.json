@@ -86,7 +86,7 @@
     "Author":  "jake",
     "Name":  "Gil Consolidator",
     "InternalName":  "GilConsolidator",
-    "AssemblyVersion":  "0.5.0.127",
+    "AssemblyVersion":  "0.5.0.128",
     "Description":  "Coordinates exact-CID trade queues, including a Receiver-first salvage workflow that groups checked donors by world, auto-sells selected NQ/HQ items, and offloads gil to up to two retainers.",
     "ApplicableVersion":  "any",
     "Tags":  [
@@ -107,7 +107,7 @@
     "DownloadLinkInstall":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/GilConsolidator/latest.zip",
     "DownloadLinkUpdate":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/GilConsolidator/latest.zip",
     "DownloadLinkTesting":  "https://raw.githubusercontent.com/jakeliu/dalamud-repo/main/plugins/GilConsolidator/latest.zip",
-    "LastUpdate":  1795898597,
+    "LastUpdate":  1797010272,
     "IsHide":  false,
     "IsTestingExclusive":  false
 },
