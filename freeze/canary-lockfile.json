@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "channel": "canary",
+  "bundleId": "20261225T225834Z-api15",
+  "capturedUtc": "2026-12-25T22:58:34Z",
+  "capturedEpoch": 1798239514,
+  "dalamudApiLevel": 15,
+  "mixedApiLevels": null,
+  "plugins": {
+    "AutoDuty": {
+      "internalName": "AutoDuty",
+      "displayName": "AutoDuty",
+      "assemblyVersion": "0.0.0.409",
+      "dalamudApiLevel": 15,
+      "zipSha256": "148145B334764EDAF6F200504784BF6F7E0029FE2D37C0E8B40B03209C3F78E6",
+      "zipSizeBytes": 2803988,
+      "mainDllSha256": "D94D364BF699F803CCCCAF3A7E04054DEFCBEAFF6FFDD689DDA0A59C55C11E6B",
+      "zipFileCount": 101,
+      "depsPresentCount": 15,
+      "depsMissing": [],
+      "upstreamFeedUrl": "https://puni.sh/api/repository/erdelf",
+      "upstreamDownloadUrl": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.409/install/latest.zip",
+      "upstreamRepoUrl": "https://github.com/erdelf/AutoDuty",
+      "upstreamDefaultBranchHeadSha": "22da2ae3d7d7a281eb9b931f9e9e12735668eeb1",
+      "license": "None (All Rights Reserved)",
+      "licenseFiles": []
+    },
+    "RotationSolver": {
+      "internalName": "RotationSolver",
+      "displayName": "Rotation Solver Reborn",
+      "assemblyVersion": "7.5.8.32",
+      "dalamudApiLevel": 15,
+      "zipSha256": "F505CE65DB838A501BD689D0BC6F24A8802A322BF4029E528977EDCE7CBD7C03",
+      "zipSizeBytes": 3524129,
+      "mainDllSha256": "D65F90D0D4ECD5E419A57115A795D917A6DE287A96B8D42757E9B5E72558BA5F",
+      "zipFileCount": 5,
+      "depsPresentCount": 3,
+      "depsMissing": [],
+      "upstreamFeedUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
+      "upstreamDownloadUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.32/latest.zip",
+      "upstreamRepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
+      "upstreamDefaultBranchHeadSha": "eac3a8889fefddce41a1c2a6fa9f338b5685fb44",
+      "license": "LGPL-3.0",
+      "licenseFiles": [
+        "RotationSolverReborn-COPYING.txt",
+        "RotationSolverReborn-COPYING.LESSER.txt"
+      ]
+    },
+    "BossMod": {
+      "internalName": "BossMod",
+      "displayName": "Boss Mod",
+      "assemblyVersion": "7.5.8.29",
+      "dalamudApiLevel": 15,
+      "zipSha256": "5F4D5E0D25A82FD36008B53F2E90C4CE1EC7653C3AD396127B58DD93B6A338AC",
+      "zipSizeBytes": 9074187,
+      "mainDllSha256": "641E027A4B7EAE6A6F6AABD1BCFB52F2D3FE9C605687066476C229FEDC02C5C6",
+      "zipFileCount": 54,
+      "depsPresentCount": 48,
+      "depsMissing": [],
+      "upstreamFeedUrl": "https://puni.sh/api/repository/veyn",
+      "upstreamDownloadUrl": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.29/install/latest.zip",
+      "upstreamRepoUrl": "https://github.com/awgil/ffxiv_bossmod",
+      "upstreamDefaultBranchHeadSha": "f078ceb299fa9513e9fea13dd7e705fbdd81cbe6",
+      "license": "BSD-3-Clause",
+      "licenseFiles": [
+        "BossMod-BSD-3-Clause.txt"
+      ]
+    },
+    "vnavmesh": {
+      "internalName": "vnavmesh",
+      "displayName": "vnavmesh",
+      "assemblyVersion": "1.2.3.15",
+      "dalamudApiLevel": 15,
+      "zipSha256": "DD4B5696C61087260BF1CCAE644458C560F5D937007CBFB43075BAE34551649B",
+      "zipSizeBytes": 1109911,
+      "mainDllSha256": "4D94923DAEB56EA7A842108A581408B0F201F4AB35966065D974A9367D7EA288",
+      "zipFileCount": 21,
+      "depsPresentCount": 11,
+      "depsMissing": [],
+      "upstreamFeedUrl": "https://puni.sh/api/repository/veyn",
+      "upstreamDownloadUrl": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
+      "upstreamRepoUrl": "https://github.com/awgil/ffxiv_navmesh",
+      "upstreamDefaultBranchHeadSha": "38d2a24c3306f24640e64efe13915a78d301e878",
+      "license": "None (All Rights Reserved)",
+      "licenseFiles": []
+    }
+  },
+  "autoDutyPaths": {
+    "source": "https://codeload.github.com/erdelf/AutoDuty/zip/refs/heads/master",
+    "zipSha256": "F5C9CB47E4A942587390493C01F66D45DE7312106A97EC3FA4BA318AA7E6D5E7",
+    "zipSizeBytes": 330560,
+    "fileCount": 315,
+    "missingRequiredTerritoryIds": []
+  },
+  "depsWarnings": [],
+  "contractAudit": null
+}

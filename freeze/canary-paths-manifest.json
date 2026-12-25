@@ -1,0 +1,1603 @@
+{
+  "schemaVersion": 1,
+  "capturedUtc": "2026-12-25T22:58:34Z",
+  "source": "https://codeload.github.com/erdelf/AutoDuty/zip/refs/heads/master",
+  "zipSha256": "F5C9CB47E4A942587390493C01F66D45DE7312106A97EC3FA4BA318AA7E6D5E7",
+  "zipSizeBytes": 330560,
+  "fileCount": 315,
+  "requiredTerritoryIds": [
+    1036,
+    1037,
+    1038,
+    1039,
+    1040,
+    1041,
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1048,
+    1062,
+    1063
+  ],
+  "missingRequiredTerritoryIds": [],
+  "files": {
+    "(1036) Sastasha.json": {
+      "sha256": "DCE8B0452F75B690F386FEDAA32978F3C387D22A2CE06301140A64DCFE237006",
+      "sizeBytes": 15974,
+      "territoryId": 1036
+    },
+    "(1037) The TamTara Deepcroft.json": {
+      "sha256": "58CE3AA85AB27682F972E933925BF9A81F18C20F158ED9EDE251C193436FD007",
+      "sizeBytes": 8629,
+      "territoryId": 1037
+    },
+    "(1038) Copperbell Mines.json": {
+      "sha256": "0FDE439EEEAB6E2582DC9B4E43F3A08501893BD5A01408921C36BC04AE4E0FA7",
+      "sizeBytes": 16076,
+      "territoryId": 1038
+    },
+    "(1039) The Thousand Maws of TotoRak.json": {
+      "sha256": "9A25E2D52547AA1A1AD12F4999C737AD89E19C4B6B31761CA9C69B79E448C90A",
+      "sizeBytes": 9514,
+      "territoryId": 1039
+    },
+    "(1040) Haukke Manor.json": {
+      "sha256": "C69BA19C2BAC0E8D12E1C3C598AC8C1F12EAC132FB6F37EA777ED6BFAF56E8CA",
+      "sizeBytes": 17180,
+      "territoryId": 1040
+    },
+    "(1041) Brayflox's Longstop.json": {
+      "sha256": "0D9B860C815A24E68B32699ADE2E2C7B6AED3E55D14EDC91793E90A02DCFD578",
+      "sizeBytes": 11041,
+      "territoryId": 1041
+    },
+    "(1042) The Stone Vigil.json": {
+      "sha256": "58BA02A29F0051BC64A62F9351925459EA6CDD006DFC6FD7819D58005D689A93",
+      "sizeBytes": 6409,
+      "territoryId": 1042
+    },
+    "(1043) Castrum Meridianum.json": {
+      "sha256": "A909274EEA36F3C28751FD8E8062C9F6E9E26F8BF680FE120EC8E8D10912A805",
+      "sizeBytes": 15687,
+      "territoryId": 1043
+    },
+    "(1044) The Praetorium.json": {
+      "sha256": "D970ABC96420ACEBE2C5CC670296D5E9007533F29836A7847023F38CB6C65480",
+      "sizeBytes": 31710,
+      "territoryId": 1044
+    },
+    "(1045) The Bowl of Embers.json": {
+      "sha256": "56F8E35617FBB008019429AF098F9BEE5BFF8FCDC91F8DBFB766DFF1CEFA24FD",
+      "sizeBytes": 906,
+      "territoryId": 1045
+    },
+    "(1046) The Navel.json": {
+      "sha256": "0CE5F052ADC0942062607F1FC61839B1F6BC0399EB5C341AEEAD088F122770FD",
+      "sizeBytes": 908,
+      "territoryId": 1046
+    },
+    "(1047) The Howling Eye.json": {
+      "sha256": "91806527B07DF71E91FBDBF0C101AC51E70E6DE3348B4DE61CB3A0C84FC2D6A8",
+      "sizeBytes": 916,
+      "territoryId": 1047
+    },
+    "(1048) The Porta Decumana.json": {
+      "sha256": "AD0B8973F99D07C21464CBDA3FE2AF669C38E19E876F97268093B49576A9C32E",
+      "sizeBytes": 2757,
+      "territoryId": 1048
+    },
+    "(1050) Alzadaal's Legacy.json": {
+      "sha256": "0A1495DF30952CE191123FFA2EB40DBE7369BB17FF70B05B773396099ED07E94",
+      "sizeBytes": 4516,
+      "territoryId": 1050
+    },
+    "(1054) Aglaia.json": {
+      "sha256": "D2860E2EFCA576A0E83081E38B045C4B4C4B4B62BED9E02C0C91021AA18C13E1",
+      "sizeBytes": 4517,
+      "territoryId": 1054
+    },
+    "(1062) Snowcloak.json": {
+      "sha256": "69EECE982B73E6B261E3C1041BABD98F0783E64BD3E8A9F8F5BE304210FEACDA",
+      "sizeBytes": 10000,
+      "territoryId": 1062
+    },
+    "(1063) The Keeper of the Lake.json": {
+      "sha256": "055D28B046317102855C119A569EF39FF6185A949EDCFC43493598A9BF753C3B",
+      "sizeBytes": 10832,
+      "territoryId": 1063
+    },
+    "(1064) Sohm Al.json": {
+      "sha256": "476BE02472936A174FAB37D86A923CED938B11F060898D52E8A55AABB24D8DCF",
+      "sizeBytes": 5517,
+      "territoryId": 1064
+    },
+    "(1064) 「Other W2W - タンク以外まとめ」 Sohm Al.json": {
+      "sha256": "D825CA70176BA34C2F33CBB1C747568011C7F99770D7D838DB61E96A507E8EB4",
+      "sizeBytes": 19916,
+      "territoryId": 1064
+    },
+    "(1064) 「Tank W2W - タンクまとめ」 Sohm Al.json": {
+      "sha256": "E0A891CA7FBB6120497B6310FD910FC84FE079D84DCE2D0070B4444518A50D12",
+      "sizeBytes": 21207,
+      "territoryId": 1064
+    },
+    "(1065) The Aery.json": {
+      "sha256": "A6D9C12D701431AAFCAB06CECF8CA193E3A159E0313C0995F0EBD8BDFC808FE1",
+      "sizeBytes": 3792,
+      "territoryId": 1065
+    },
+    "(1065) 「Other W2W - タンク以外まとめ」 The Aery.json": {
+      "sha256": "A10627B6965A9D7C6B7CD2DD117961E23649A0F5F58EA49E3A02BEA2DE168FC5",
+      "sizeBytes": 16964,
+      "territoryId": 1065
+    },
+    "(1065) 「Tank W2W - タンクまとめ」 The Aery.json": {
+      "sha256": "BF9694D00B4166DB39D7D63A0676B5913B1F6959D54297FBCF33032A8F46E96D",
+      "sizeBytes": 20608,
+      "territoryId": 1065
+    },
+    "(1066) The Vault.json": {
+      "sha256": "B8833CB77D2848E20688C5B5AC4D3FC6E5BC1F5CD45C3B2B5783A92EAE82736B",
+      "sizeBytes": 5590,
+      "territoryId": 1066
+    },
+    "(1066) 「Other W2W - タンク以外まとめ」 The Vault.json": {
+      "sha256": "9492EF4BC45E17E55A814C19AA4C686FF5D1CE506794DC6941FBFA61272CDBC3",
+      "sizeBytes": 19215,
+      "territoryId": 1066
+    },
+    "(1066) 「Tank W2W - タンクまとめ」 The Vault.json": {
+      "sha256": "FDF7A2C73EC7CA830408CB923E079DA30B69FF727EA5698C551A5040C5EBD0F0",
+      "sizeBytes": 22922,
+      "territoryId": 1066
+    },
+    "(1067) Thornmarch (Hard).json": {
+      "sha256": "AFAE2676E545F4499BDAA7BBF3F4AFFB23116C96A1CE623B44B2E0F121374810",
+      "sizeBytes": 992,
+      "territoryId": 1067
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 1 - Left.json": {
+      "sha256": "5B751D2CA4635252B6A490BC23BA8B62C69E3A0CA448AD06C97068C7B000EF7B",
+      "sizeBytes": 11359,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 10 - Middle.json": {
+      "sha256": "515DD71714DE513513C87EB6C1665E62920A30EB03D1CC2E688CFA5119FBEFB2",
+      "sizeBytes": 10115,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 11 - Middle.json": {
+      "sha256": "5E11C15E4D2FDE14C2F089AAFB7F8600E6BEB866880A8B4CDB6D2C8845619201",
+      "sizeBytes": 10115,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 12 - Right.json": {
+      "sha256": "E3361F6AB39C144B43D6FE325E940632E95C60F1B984D305C460AE17F126F3AA",
+      "sizeBytes": 9436,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 2 - Left.json": {
+      "sha256": "D95530E2B95660E8E07D80911E589344E96CF0B8D8B45BBD94488E25C651B384",
+      "sizeBytes": 10536,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 3 - Left.json": {
+      "sha256": "3B46C12E3ADB190AECBBB4B90CC40706083FCDAFEBBEBF444241B5B9315A0180",
+      "sizeBytes": 11029,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 4 - Left.json": {
+      "sha256": "6251D150EA62E55B94B2A0C3F542F1CA819508DA7C5E371CF500404DE8BC37F8",
+      "sizeBytes": 9986,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 5 - Right.json": {
+      "sha256": "7B7C6DB0DD7C68CCCFC81A7EC941D9336158D88A8E3ADF0EABA3B72FC0A46E74",
+      "sizeBytes": 6912,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 6 - Right.json": {
+      "sha256": "DE7E7B5565C159F36D234ED1B472F867F1D01B43459D9B334BA4D4F8070B97FD",
+      "sizeBytes": 6326,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 7 - Right.json": {
+      "sha256": "34CBCFDE16C1948945455324A550C54D55E55BC0F68C75604E8AE63948BFC603",
+      "sizeBytes": 5928,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 8 - Middle.json": {
+      "sha256": "B5E3093408FB8FC976C66841731989F4271B1AD357BDCA47A2DC4CDE92906447",
+      "sizeBytes": 9835,
+      "territoryId": 1069
+    },
+    "(1069) The Sil'dihn Subterrane - Exit 9 - Middle.json": {
+      "sha256": "36B6C29AF50D133E728067ED99C5B4B741B3F92A3A99158B7505643C6296D60C",
+      "sizeBytes": 9834,
+      "territoryId": 1069
+    },
+    "(1070) The Fell Court of Troia.json": {
+      "sha256": "72F4CF95DAA6403B6B0B78DF0705B143059AB22B5121F0B729AC304FD53AC6CB",
+      "sizeBytes": 5007,
+      "territoryId": 1070
+    },
+    "(1097) Lapis Manalis.json": {
+      "sha256": "DA8EF78D6B28B0312FD8E480C01E0CC3D8C6DAACFD84E68DA67D49A52CC26476",
+      "sizeBytes": 6678,
+      "territoryId": 1097
+    },
+    "(1109) The Great Gubal Library.json": {
+      "sha256": "EF4D42872AE748A166A17237930B7ED9AB3BCF47ABD0DFE3F3AF976D27F81168",
+      "sizeBytes": 3056,
+      "territoryId": 1109
+    },
+    "(1109) 「Other W2W - タンク以外まとめ」 The Great Gubal Library.json": {
+      "sha256": "C346B532890B37D46763E70666FA66BA20A6786285A13ACD3562C3658A463EC5",
+      "sizeBytes": 16346,
+      "territoryId": 1109
+    },
+    "(1109) 「Tank W2W - タンクまとめ」 The Great Gubal Library.json": {
+      "sha256": "52D62EF72589C56D75141E8E5D0A203400863B25462CE1C2249EE061A3916EA2",
+      "sizeBytes": 24858,
+      "territoryId": 1109
+    },
+    "(1110) The Aetherochemical Research Facility.json": {
+      "sha256": "B562A96B83C91DE1F0DE0AA82CCA50D40D6C40ABB3AEB01A80AFF039E6B8835F",
+      "sizeBytes": 15411,
+      "territoryId": 1110
+    },
+    "(1111) The Antitower.json": {
+      "sha256": "7A482DD707A5FAF7E249F2C518A2DA076675ABEFE01F4C9B14E66332E402DDFA",
+      "sizeBytes": 7741,
+      "territoryId": 1111
+    },
+    "(1112) Sohr Khai.json": {
+      "sha256": "AC89B0753712395B737086FD826742B77EE9DAD6BBD607821EF959325DE9D6A7",
+      "sizeBytes": 8704,
+      "territoryId": 1112
+    },
+    "(1113) Xelphatol.json": {
+      "sha256": "6F2FA1BA572A461855E5C418846B230E8C122EF3D2428E18F3D257904C01F1E0",
+      "sizeBytes": 8867,
+      "territoryId": 1113
+    },
+    "(1114) Baelsar's Wall.json": {
+      "sha256": "A34CC79720FF4100BF6E17E8ADF209829EFE20B81459D0490FB11F7D7E680868",
+      "sizeBytes": 11861,
+      "territoryId": 1114
+    },
+    "(1126) The Aetherfont.json": {
+      "sha256": "61B3C3EA501DBF83E4C66FC29C34264A6C2C86B5958B08D7FD7932F399020CAE",
+      "sizeBytes": 9211,
+      "territoryId": 1126
+    },
+    "(1127) React to Attack Markers.json": {
+      "sha256": "2342728C55969C5C41CF124F02EB211BD2EDC3DF975539EF0C866BBBEC199A47",
+      "sizeBytes": 4524,
+      "territoryId": 1127
+    },
+    "(1128) React to Floor Markers.json": {
+      "sha256": "3038203F62EAAEF769F3CEE9B0DF16015918A89400DAA5C9AB6B14696AD9DD23",
+      "sizeBytes": 3990,
+      "territoryId": 1128
+    },
+    "(1129) React to Advanced Visual Indicators.json": {
+      "sha256": "3038203F62EAAEF769F3CEE9B0DF16015918A89400DAA5C9AB6B14696AD9DD23",
+      "sizeBytes": 3990,
+      "territoryId": 1129
+    },
+    "(1137) Mount Rokkon - Exit 1 - Left.json": {
+      "sha256": "C16AC9A6E649B4922F4C9464E3B4466C45F3F0214279EC95D743119B64AEB6BC",
+      "sizeBytes": 8736,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 10 - Right.json": {
+      "sha256": "DF2E6B9CBC57BB709C1FD98A57FDC54D3CAE97EA8F8302217DF76A86E6F1D48B",
+      "sizeBytes": 8493,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 11 - Right.json": {
+      "sha256": "2797F63498AAE268042B1504FB71F79E0759DC0C83A0F7F87403C7BECB79B734",
+      "sizeBytes": 8990,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 12 - Middle.json": {
+      "sha256": "2C4DD04B2AE6DEF906C8AC862B8F3863D13D02A28A77A13556C711BB15988CE7",
+      "sizeBytes": 17039,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 2 - Left.json": {
+      "sha256": "FDF0AA779071E724F241996F2F2188EA87C47763FC80C94C7F63C784A67C8F2E",
+      "sizeBytes": 8232,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 3 - Left.json": {
+      "sha256": "EFE1A372F1FCAE41AEEA6E5627A7C9F69AFD45ECBB385A61FB30B56405AC8AE7",
+      "sizeBytes": 10514,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 4 - Left.json": {
+      "sha256": "B29FEE4348267EE3EB3725F201CF4C1FC0366DD7256989966585786234F7325B",
+      "sizeBytes": 10479,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 5 - Middle.json": {
+      "sha256": "A6118BF1F098FDF3E650EA24D3CD8C40F14074F3648BBA1575BC93FB8DD2754B",
+      "sizeBytes": 8417,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 6 - Middle.json": {
+      "sha256": "DC2234D12D6230EA130A5AAA66C84627658D502FAF372210EC92BFA07DCE7A3F",
+      "sizeBytes": 8417,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 7 - Middle.json": {
+      "sha256": "94D0642EDDEEE8B9D56B4368B077E194855D455E1B7D5F589E8B5C98B6CC0D02",
+      "sizeBytes": 12418,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 8 - Right.json": {
+      "sha256": "E30E5051CF947201D4F8E0530F917278E43246BA78A21FC9BA4BD813645100F5",
+      "sizeBytes": 7315,
+      "territoryId": 1137
+    },
+    "(1137) Mount Rokkon - Exit 9 - Right.json": {
+      "sha256": "02B03785E4BC900B166D9A883BAC8BC1BC20C7955D8BBC4629AE61951EE35692",
+      "sizeBytes": 5263,
+      "territoryId": 1137
+    },
+    "(1142) The Sirensong Sea.json": {
+      "sha256": "7000D20AA8D63E0821802297FC30418275E317EDBE8AAEE9CC3133378C3CE25D",
+      "sizeBytes": 5396,
+      "territoryId": 1142
+    },
+    "(1142) 「Other W2W - タンク以外まとめ」 The Sirensong Sea.json": {
+      "sha256": "CE4F73D8AB0BE1263B3FAAF9F1C2EFFEE3B9F9256B33B4F18AB5CE1D8D638E92",
+      "sizeBytes": 16248,
+      "territoryId": 1142
+    },
+    "(1142) 「Tank W2W - タンクまとめ」 The Sirensong Sea.json": {
+      "sha256": "809DF5544C8C86A42BBFBC91F9E3500FDA4D7BEBD7F56B38892077271CF027CB",
+      "sizeBytes": 19914,
+      "territoryId": 1142
+    },
+    "(1143) Bardam's Mettle.json": {
+      "sha256": "EBC23F9AFB78CF1F406483C9402B71B357D333CE58E317F1A8F1EB6EC67AF3D7",
+      "sizeBytes": 4800,
+      "territoryId": 1143
+    },
+    "(1143) 「Other W2W - タンク以外まとめ」 Bardam's Mettle.json": {
+      "sha256": "5ED4A054293222DC2C4F054B54A78619EB65E972FD66E99A6785772F2B31AA5E",
+      "sizeBytes": 16735,
+      "territoryId": 1143
+    },
+    "(1143) 「Tank W2W - タンクまとめ」 Bardam's Mettle.json": {
+      "sha256": "50EF226C1CF02FEA5E5B00B7BC9CF69028BAC5D3F494B16DCD2D452D96EC766D",
+      "sizeBytes": 24782,
+      "territoryId": 1143
+    },
+    "(1144) Doma Castle.json": {
+      "sha256": "FCF830101F92369A86C29F431262703CCB2A3C9B52E190B3AA80716995829C2D",
+      "sizeBytes": 3062,
+      "territoryId": 1144
+    },
+    "(1144) 「Other W2W - タンク以外まとめ」 Doma Castle.json": {
+      "sha256": "E472424C7499FD001763809D52CC22AECE46CAE146950E034F551F6CF2BB9DF4",
+      "sizeBytes": 13999,
+      "territoryId": 1144
+    },
+    "(1144) 「Tank W2W - タンクまとめ」 Doma Castle.json": {
+      "sha256": "6FF2ECED346484F55FC497CFF69F1A4950A9F689D2C6322A085FC901526AF2AB",
+      "sizeBytes": 17780,
+      "territoryId": 1144
+    },
+    "(1145) Castrum Abania.json": {
+      "sha256": "FDC3E80CD386F8908EABD7785F9D51CE9A5BF8FAE4BE1DA410F205897FE3B4CA",
+      "sizeBytes": 4502,
+      "territoryId": 1145
+    },
+    "(1145) 「Other W2W - タンク以外まとめ」 Castrum Abania.json": {
+      "sha256": "63A9F399D270C3B93F7FD539F1674C34EF8DBCEAC59E08FA2611280ADB1493D1",
+      "sizeBytes": 10695,
+      "territoryId": 1145
+    },
+    "(1145) 「Tank W2W - タンクまとめ」 Castrum Abania.json": {
+      "sha256": "53592CC12A6DD0B7EC705A1A4F15065C43D3DBDDCC0E3547EEDF3588A651C4CC",
+      "sizeBytes": 15761,
+      "territoryId": 1145
+    },
+    "(1146) Ala Mhigo.json": {
+      "sha256": "EEB18720B624515FB48F6A49EE15243E886C4768E13466914DB1F4768844B99E",
+      "sizeBytes": 5461,
+      "territoryId": 1146
+    },
+    "(1164) The Lunar Subterrane.json": {
+      "sha256": "0F15836CB36D88FFB0BC3F86A352C62A23A4DED87CB4D57E40D528B393504039",
+      "sizeBytes": 7221,
+      "territoryId": 1164
+    },
+    "(1167) Ihuykatumu.json": {
+      "sha256": "3056A27EB462E9A0F80483F234279225FD5A2ADB9D2E1E6C1608E13E26A6CF14",
+      "sizeBytes": 7186,
+      "territoryId": 1167
+    },
+    "(1167) 「Other - タンク以外」 Ihuykatumu.json": {
+      "sha256": "D79ECFB070525ADE128F13646310EA6393AA0742129AA786A7C1535AEF69BD94",
+      "sizeBytes": 21106,
+      "territoryId": 1167
+    },
+    "(1167) 「Tank W2W - タンクまとめ」 Ihuykatumu.json": {
+      "sha256": "47D516E75F3962B5299A43C60FC8117F82A15D5178820B4BD7925087ACEE0EC1",
+      "sizeBytes": 20900,
+      "territoryId": 1167
+    },
+    "(1167) 「W2W-まとめ」 Ihuykatumu.json": {
+      "sha256": "DDA9E70E1343F7A6B9F4B83EC965C6EDF12828F95FC605B6C4088483B854D6A6",
+      "sizeBytes": 10616,
+      "territoryId": 1167
+    },
+    "(1172) The Drowned City of Skalla.json": {
+      "sha256": "0EDFE60BD13C61AD3DA46CA65CB01F010D40DA7ED2BBB9C348A6D3345BCA465B",
+      "sizeBytes": 3485,
+      "territoryId": 1172
+    },
+    "(1173) The Burn.json": {
+      "sha256": "EA90CCD84B9C4B9DC1AA294B4E214B0237F5C4AB383ED80358E5C0944A883E1A",
+      "sizeBytes": 4490,
+      "territoryId": 1173
+    },
+    "(1174) The Ghimlyt Dark.json": {
+      "sha256": "FE1785151C9A08F853D61D0638F4B520B5C235327A67F150D9579297CE4E85CB",
+      "sizeBytes": 4656,
+      "territoryId": 1174
+    },
+    "(1176) Aloalo Island - Path 1.json": {
+      "sha256": "ADE42B3B79EB5B14005C03A06884A3CE8B072118F1C89917B88C6CD3F3C55F7E",
+      "sizeBytes": 10272,
+      "territoryId": 1176
+    },
+    "(1176) Aloalo Island - Path 2.json": {
+      "sha256": "D9E11BCF57A47DA7FC81E6098795576F5195C8C022B24CD3B8421B8309E1ED8E",
+      "sizeBytes": 9342,
+      "territoryId": 1176
+    },
+    "(1176) Aloalo Island - Path 3.json": {
+      "sha256": "3503F8487D2527D694FB109F447885D8F116A86EA8A81C190D19B037C8C8C465",
+      "sizeBytes": 10605,
+      "territoryId": 1176
+    },
+    "(1176) Aloalo Island - Path 4.json": {
+      "sha256": "64CFA4D44A034FBD7E6495D3839A7D513A4E4435C36262EC223B25F1A1CD7438",
+      "sizeBytes": 10606,
+      "territoryId": 1176
+    },
+    "(1193) Worqor Zormor.json": {
+      "sha256": "3808E0286EAAA30355C72EF319EA1E0287B78BA272C281AAACAD45BC3358D414",
+      "sizeBytes": 8015,
+      "territoryId": 1193
+    },
+    "(1193) 「Other - タンク以外」 Worqor Zormor.json": {
+      "sha256": "C02A6EBA32A42390C56FFE0520F0F36853B10615E123AB953E8F2B585B51B0D1",
+      "sizeBytes": 27538,
+      "territoryId": 1193
+    },
+    "(1193) 「Tank W2W - タンクまとめ」 Worqor Zormor.json": {
+      "sha256": "C74988427B86D800363B206A7C6726F5ED61EFB91834C37CC99642608FA17D5D",
+      "sizeBytes": 22893,
+      "territoryId": 1193
+    },
+    "(1193) 「W2W-まとめ」 Worqor Zormor.json": {
+      "sha256": "4F4372976A4DA5F739D95249AF1290B256B30C2CDB64C97E9B2F46EE56358B0C",
+      "sizeBytes": 11496,
+      "territoryId": 1193
+    },
+    "(1194) The Skydeep Cenote.json": {
+      "sha256": "CA18F8CE4874B2119679B9776FA1F70863D0D08B38B2A7C6D83C2AE8465F27ED",
+      "sizeBytes": 6060,
+      "territoryId": 1194
+    },
+    "(1194) 「Other - タンク以外」 The Skydeep Cenote.json": {
+      "sha256": "40E6FF7621A884071F2E64347B969994E9568CA517A0AEBD5EFF67E65F526B8A",
+      "sizeBytes": 20902,
+      "territoryId": 1194
+    },
+    "(1194) 「Tank W2W - タンクまとめ」 The Skydeep Cenote.json": {
+      "sha256": "10CBFFFBEF8976337D71716CC3E2B4C8BF0262FFCD04EF59A4C680692AE25367",
+      "sizeBytes": 18090,
+      "territoryId": 1194
+    },
+    "(1194) 「W2W-まとめ」 The Skydeep Cenote.json": {
+      "sha256": "8889AC1C2EA49A8B33E705641B0434A8958D6348513AAFFF41FCC138B18AAB49",
+      "sizeBytes": 10234,
+      "territoryId": 1194
+    },
+    "(1195) Worqor Lar Dor.json": {
+      "sha256": "761239A6C60CAD8F8E9751F95237B6F9FBA75FADDA39127B3484BFA0404D8B55",
+      "sizeBytes": 382,
+      "territoryId": 1195
+    },
+    "(1198) Vanguard.json": {
+      "sha256": "C77C166516EF651F30849CF0AFCCCF75CFF57E55354E891572260EF3EDD327B1",
+      "sizeBytes": 4422,
+      "territoryId": 1198
+    },
+    "(1198) 「Other W2W - タンク以外まとめ」 Vanguard.json": {
+      "sha256": "321F9F9C428A81C801FB509FAA910E17B540DDB7A7247464D65D435451486B65",
+      "sizeBytes": 13653,
+      "territoryId": 1198
+    },
+    "(1198) 「Tank W2W - タンクまとめ」 Vanguard.json": {
+      "sha256": "7CAE9D547D916A31A70D99FE78ED178833203DCDD5D77D68E317B4414C3FD03E",
+      "sizeBytes": 16220,
+      "territoryId": 1198
+    },
+    "(1198) 「W2W-まとめ」 Vanguard.json": {
+      "sha256": "744E50218704B5B95AC6EE66DB99274EDE236827739A379496398D9F597CC5DC",
+      "sizeBytes": 9926,
+      "territoryId": 1198
+    },
+    "(1199) Alexandria.json": {
+      "sha256": "3D527E34E6D11F8BB30C47E57FACB12C72E5648B580DE6D53927EEF70E386B5E",
+      "sizeBytes": 7661,
+      "territoryId": 1199
+    },
+    "(1199) 「Other W2W - タンク以外まとめ」 Alexandria.json": {
+      "sha256": "D2751FE92A93CD74348FBC224CC907A917B942115993DE13C9B37E7E8C34495B",
+      "sizeBytes": 14560,
+      "territoryId": 1199
+    },
+    "(1199) 「Tank W2W - タンクまとめ」 Alexandria.json": {
+      "sha256": "D82B1AA627D1CD92A13779F80584BCCEF69B27C1B37816E3068A5AA30ADB6DC8",
+      "sizeBytes": 18008,
+      "territoryId": 1199
+    },
+    "(1199) 「W2W-まとめ」 Alexandria.json": {
+      "sha256": "D747998B19172872B64E84516CD3B740A4BE74241AB98D24D785CF0D32B9D6DF",
+      "sizeBytes": 9284,
+      "territoryId": 1199
+    },
+    "(1200) Everkeep.json": {
+      "sha256": "1D6E0BA291F247151E999BAA040CC51A4C6932DCB0F0BB1DDDCE6B3402821A86",
+      "sizeBytes": 517,
+      "territoryId": 1200
+    },
+    "(1202) The Interphos.json": {
+      "sha256": "351A225250169BD2DD720717C63B42DE4C932ED9927F6943B8538B5AC41945E0",
+      "sizeBytes": 425,
+      "territoryId": 1202
+    },
+    "(1208) Origenics.json": {
+      "sha256": "53B760BDE7ADDCBA929D8231CC942AADF2D8426471B2749320689EEC12BEA905",
+      "sizeBytes": 11333,
+      "territoryId": 1208
+    },
+    "(1208) 「Other W2W - タンク以外まとめ」 Origenics.json": {
+      "sha256": "768D54FBEEB86C71DEDBC1B9479652F987ED32981A6B72CD8D09B96F6CADF60D",
+      "sizeBytes": 17273,
+      "territoryId": 1208
+    },
+    "(1208) 「Tank W2W - タンクまとめ」 Origenics.json": {
+      "sha256": "AE839AF51273B47681C7520E13DB9A88E99389452FC0F83AFEB25F836DB49FD0",
+      "sizeBytes": 20749,
+      "territoryId": 1208
+    },
+    "(1208) 「W2W-まとめ」 Origenics.json": {
+      "sha256": "9B0E14015574BD3630A4AF02E5922F8E0C659B5389E1AC530F4D0E964D1E298B",
+      "sizeBytes": 10308,
+      "territoryId": 1208
+    },
+    "(1225) AAC Light-heavyweight M1.json": {
+      "sha256": "3521BD2E2FDC7B8CCA7BA718A1C487C8CA025BD850C7C857D7D9833E30BA9104",
+      "sizeBytes": 947,
+      "territoryId": 1225
+    },
+    "(1242) Yuweyawata Field Station.json": {
+      "sha256": "C1535090880A60E1FC0416CBDB54A0CB7E4419BEDA12838D5C75EA871E306560",
+      "sizeBytes": 11382,
+      "territoryId": 1242
+    },
+    "(1245) Halatali.json": {
+      "sha256": "E1825734FDDB3AE9081E85A8FC19E1E350A7C93B1629FED6FF2119349E5B4404",
+      "sizeBytes": 12300,
+      "territoryId": 1245
+    },
+    "(1248) Jeuno The First Walk.json": {
+      "sha256": "AD4D02227D1A9BD3BE6A0FD2BD1BC49C53E5F34E4B16BD4801A798EB7F089BA5",
+      "sizeBytes": 11842,
+      "territoryId": 1248
+    },
+    "(1266) The Underkeep.json": {
+      "sha256": "E6227AB7B04724C5E34F7D010C16E9726D849C00DEF9B6C933D44F49D169C925",
+      "sizeBytes": 11489,
+      "territoryId": 1266
+    },
+    "(1267) The Sunken Temple of Qarn.json": {
+      "sha256": "D8132C23C320C743E0581B5252657725B4FD092FDECDBF99DBCAA68B313070AC",
+      "sizeBytes": 21276,
+      "territoryId": 1267
+    },
+    "(1292) The Meso Terminal.json": {
+      "sha256": "6BC7E37D64E28E24326E4891EB68E2ED7D84220A528EFC887BEF5C0F18C4CB2B",
+      "sizeBytes": 17481,
+      "territoryId": 1292
+    },
+    "(1303) Cutter's Cry.json": {
+      "sha256": "7A5E719049CEFD741DE69A3CA012B448754F1CDBABD23CCAD350E630401E44E3",
+      "sizeBytes": 12299,
+      "territoryId": 1303
+    },
+    "(1314) Mistwake.json": {
+      "sha256": "80C04FFC6B3CED84C01837BE0B91D8BCA180AFC06C1C207FB13BA295D84C391B",
+      "sizeBytes": 7590,
+      "territoryId": 1314
+    },
+    "(1315) The Merchant's Tale.json": {
+      "sha256": "E2FCF9DB6D53F38F90930DD523D25F8D8CB310482F86F76FC4A18ABC19420F97",
+      "sizeBytes": 78534,
+      "territoryId": 1315
+    },
+    "(1330) Dzemael Darkhold.json": {
+      "sha256": "F2E0A3C4F871901CCD9148DE6788D7E7E3974225F7D3D5F2646857F71056A47A",
+      "sizeBytes": 9920,
+      "territoryId": 1330
+    },
+    "(1331) The Aurum Vale.json": {
+      "sha256": "E4AF7EA0E61BE5F45FBAB12152CD72FFA33BE1DABA5BC14F6394C728CB289BF7",
+      "sizeBytes": 9336,
+      "territoryId": 1331
+    },
+    "(1339) First Board of the Unbroken.json": {
+      "sha256": "32A657683E814F442820E889F5C10B119DD75E4B8359DE27C354CF25B94DD167",
+      "sizeBytes": 23133,
+      "territoryId": 1339
+    },
+    "(1340) Second Board of the Unbroken.json": {
+      "sha256": "540F561AC0336BC71FC476763EBC44FC16CA16CC6EA8858B06F9A7CBFB579E91",
+      "sizeBytes": 16591,
+      "territoryId": 1340
+    },
+    "(1341) Third Board of the Unbroken.json": {
+      "sha256": "280A1F83748288CEB5FF385AC8293C9BC0B6AD754384E02AA7A129E8ACEEA007",
+      "sizeBytes": 19928,
+      "territoryId": 1341
+    },
+    "(1342) First Master's Board.json": {
+      "sha256": "F89BFA894ADEDD098E1EFEA1186E430D226D2E665497DFBCB307D30C68A4454B",
+      "sizeBytes": 17862,
+      "territoryId": 1342
+    },
+    "(1343) Second Master's Board.json": {
+      "sha256": "F0BC5CDDA52B80631A62F3321F0F11B15812DA5E7EF535419AA915C4F2406BA3",
+      "sizeBytes": 39324,
+      "territoryId": 1343
+    },
+    "(1345) The Clyteum.json": {
+      "sha256": "E6EF045D427AB2EFC5CEFA90CB2AE84DD951553182C69CC837E55D47DBCF9A3A",
+      "sizeBytes": 12198,
+      "territoryId": 1345
+    },
+    "(1366) The Dusk Vigil.json": {
+      "sha256": "328B949984F7BAD0FF3AF8BA56A42D5F7A337FC8CC1CC50AA1CF00A77AA95634",
+      "sizeBytes": 9076,
+      "territoryId": 1366
+    },
+    "(1367) Shisui of the Violet Tides.json": {
+      "sha256": "EFB37A7FFAD90ACE098B21A1F59B6C6779E4D596A70A7BA7321C13A1822F48F2",
+      "sizeBytes": 6434,
+      "territoryId": 1367
+    },
+    "(142) The Dragon's Neck.json": {
+      "sha256": "1379C1E7493F6309627985F8FA3112D6AC6E4F7EAA05F225195B7B18E59D8C3B",
+      "sizeBytes": 626,
+      "territoryId": 142
+    },
+    "(151) The World of Darkness.json": {
+      "sha256": "4B035FF8CF2F71345F9D57BBC8817B7B9164480F4E5AD4E99A5F0BF117A37FAC",
+      "sizeBytes": 3985,
+      "territoryId": 151
+    },
+    "(159) The Wanderer's Palace.json": {
+      "sha256": "B22FC1DF21CE03D8AA54CF367D90A03359CA44F84031FB8D71D6702AE10A1135",
+      "sizeBytes": 23284,
+      "territoryId": 159
+    },
+    "(160) Pharos Sirius.json": {
+      "sha256": "08DD0DD114AE21A7C2DE9C61B79D0496129C344288CC623058ED8CC979EB32B4",
+      "sizeBytes": 10892,
+      "territoryId": 160
+    },
+    "(162) Halatali.json": {
+      "sha256": "FA0DB948CF334E9F10CAC51E1496EB39C65D8E2CFD2B07FE44C442D5C72A7516",
+      "sizeBytes": 8992,
+      "territoryId": 162
+    },
+    "(163) The Sunken Temple of Qarn.json": {
+      "sha256": "A7408D018D5ECD9995B561C67440AF3151FCC8D9CE23023DF9948E316CC11DD8",
+      "sizeBytes": 9596,
+      "territoryId": 163
+    },
+    "(167) Amdapor Keep.json": {
+      "sha256": "A90C9FD7A81FE4AEF662B678A0651E0B5A60F03C474A4C1714F6E1951673DDD3",
+      "sizeBytes": 10148,
+      "territoryId": 167
+    },
+    "(170) Cutter's Cry.json": {
+      "sha256": "4A6E1DA20E419199DF5FD0C49C09B9FFDFDB2140B7818C79499E950079AE9B9F",
+      "sizeBytes": 4744,
+      "territoryId": 170
+    },
+    "(171) Dzemael Darkhold.json": {
+      "sha256": "BAF028121F4A7D66333822193102DD3746C58B4ABB4594AA002B3455D1C585BE",
+      "sizeBytes": 10282,
+      "territoryId": 171
+    },
+    "(172) The Aurum Vale.json": {
+      "sha256": "4EF0AE84ACEAD9E8CD7BFDAFF1163928130AB37C1F290DD55DEE06B5914CD325",
+      "sizeBytes": 7071,
+      "territoryId": 172
+    },
+    "(174) The Labyrinth of the Ancients.json": {
+      "sha256": "62DEABCEC4BA5D999167F5142D550C293A27DFE6FDC8FD651E4418EB2F20CBCE",
+      "sizeBytes": 6515,
+      "territoryId": 174
+    },
+    "(188) The Wanderer's Palace (Hard).json": {
+      "sha256": "B1607C8E7D7392F3F47DFD2F09859500520A8F1754A821DB772EA244528E62DE",
+      "sizeBytes": 10796,
+      "territoryId": 188
+    },
+    "(189) Amdapor Keep (Hard).json": {
+      "sha256": "F96FDD6DA2545206FE37FA2A923E9498A8BF0F08F954FF246D05AC96DBDF6237",
+      "sizeBytes": 10501,
+      "territoryId": 189
+    },
+    "(193) The Final Coil of Bahamut - Turn 1.json": {
+      "sha256": "46A3C3C1645EFB4A0D7B8471BC00BE080D7C25ECF36D3C4AE9AE721970C3718A",
+      "sizeBytes": 4489,
+      "territoryId": 193
+    },
+    "(194) The Final Coil of Bahamut - Turn 2.json": {
+      "sha256": "EDD5EC424BA44FC44BCF568119CE5F30C2FD3602D6F428F177439151504A8B09",
+      "sizeBytes": 9618,
+      "territoryId": 194
+    },
+    "(195) The Final Coil of Bahamut - Turn 3.json": {
+      "sha256": "D885C7EEC1530B1B14F5955EAFE3CB1073A8D31DEA70CC093BD359F232FC1950",
+      "sizeBytes": 572,
+      "territoryId": 195
+    },
+    "(196) The Final Coil of Bahamut - Turn 4.json": {
+      "sha256": "CB65B098AD0638217854357DB4C6D09F818A97F0EFDF0A79FEDFDE219E162809",
+      "sizeBytes": 506,
+      "territoryId": 196
+    },
+    "(241) The Binding Coil of Bahamut - Turn 1.json": {
+      "sha256": "6E270EB1B78AB4FDE087AAD2F8EB18B6AEC4EB21917852C1C7F8D179AD5B8F4E",
+      "sizeBytes": 3086,
+      "territoryId": 241
+    },
+    "(242) The Binding Coil of Bahamut - Turn 2.json": {
+      "sha256": "41B9832EC260D56B70EDA2D187C527197A813C548BFA99A82F7D5D24E46935C7",
+      "sizeBytes": 2447,
+      "territoryId": 242
+    },
+    "(243) The Binding Coil of Bahamut - Turn 3.json": {
+      "sha256": "1C5CD460D0863076280AB1ABA0BAB46BCFEEFEB9B6883EE4B46DD12307B50A11",
+      "sizeBytes": 18818,
+      "territoryId": 243
+    },
+    "(244) The Binding Coil of Bahamut - Turn 4.json": {
+      "sha256": "2BD0FEEA3DBFECE20E887AF13751ACB6D307AAE029216E5DC563FFE57A0DEF61",
+      "sizeBytes": 1889,
+      "territoryId": 244
+    },
+    "(245) The Binding Coil of Bahamut - Turn 5.json": {
+      "sha256": "6E823D577C84D84378B049C582478E5E314B3A819802B9BA72203D630CF2BEC2",
+      "sizeBytes": 1483,
+      "territoryId": 245
+    },
+    "(281) The Whorleater (Hard).json": {
+      "sha256": "647B591909FA4B2AEB7014333C32382BCD47AC22625DC99A6D1C18614A0EA81F",
+      "sizeBytes": 912,
+      "territoryId": 281
+    },
+    "(292) The Bowl of Embers (Hard).json": {
+      "sha256": "56F8E35617FBB008019429AF098F9BEE5BFF8FCDC91F8DBFB766DFF1CEFA24FD",
+      "sizeBytes": 906,
+      "territoryId": 292
+    },
+    "(293) The Navel (Hard).json": {
+      "sha256": "0CE5F052ADC0942062607F1FC61839B1F6BC0399EB5C341AEEAD088F122770FD",
+      "sizeBytes": 908,
+      "territoryId": 293
+    },
+    "(294) The Howling Eye (Hard).json": {
+      "sha256": "49F7EA434D2D257846D51E74C9A93C6901EF7F30F51B51C10C5B7FEDF2F336D5",
+      "sizeBytes": 916,
+      "territoryId": 294
+    },
+    "(295) The Bowl of Embers (Extreme).json": {
+      "sha256": "56F8E35617FBB008019429AF098F9BEE5BFF8FCDC91F8DBFB766DFF1CEFA24FD",
+      "sizeBytes": 906,
+      "territoryId": 295
+    },
+    "(296) The Navel (Extreme).json": {
+      "sha256": "0CE5F052ADC0942062607F1FC61839B1F6BC0399EB5C341AEEAD088F122770FD",
+      "sizeBytes": 908,
+      "territoryId": 296
+    },
+    "(297) The Howling Eye (Extreme).json": {
+      "sha256": "78FB261E1CFD55CC929C00D85549DA6DA3B52F2CA534083813AA8201817B6C0E",
+      "sizeBytes": 916,
+      "territoryId": 297
+    },
+    "(348) The Minstrel's Ballad Ultima's Bane.json": {
+      "sha256": "8EF0F72F3425809BAF067703848CCF54292A4FE1F7D2927AA5E645907BE46128",
+      "sizeBytes": 727,
+      "territoryId": 348
+    },
+    "(349) Copperbell Mines (Hard).json": {
+      "sha256": "EDAF759582B897F11C58B9C019CE7900591375B43BCE1C345785B8B4EC8917AD",
+      "sizeBytes": 11995,
+      "territoryId": 349
+    },
+    "(350) Haukke Manor (Hard).json": {
+      "sha256": "489517BF308E5FA74D0488B202C4368BEE22717930F47013C39092E4A48450DC",
+      "sizeBytes": 14354,
+      "territoryId": 350
+    },
+    "(355) The Second Coil of Bahamut - Turn 1.json": {
+      "sha256": "4E72E6532388C173E4A901C1E9EA4E37485EEAB63C064E1680D639B034C178AA",
+      "sizeBytes": 4207,
+      "territoryId": 355
+    },
+    "(356) The Second Coil of Bahamut - Turn 2.json": {
+      "sha256": "134B00D1543B0A9907960DC2302775C234826636CF0A1FEA3C3F7D20DCA5FE42",
+      "sizeBytes": 3489,
+      "territoryId": 356
+    },
+    "(357) The Second Coil of Bahamut - Turn 3.json": {
+      "sha256": "68E9A757B9E3BB6FD571EA2EA1213F4C5C1F61032F6B8FF2951C0BD90D0981FC",
+      "sizeBytes": 4779,
+      "territoryId": 357
+    },
+    "(358) The Second Coil of Bahamut - Turn 4.json": {
+      "sha256": "E074BF928505C301C17D08A2C91E87CE811A0A0E9EB89537FCDFB629CF272889",
+      "sizeBytes": 1575,
+      "territoryId": 358
+    },
+    "(359) The Whorleater (Extreme).json": {
+      "sha256": "647B591909FA4B2AEB7014333C32382BCD47AC22625DC99A6D1C18614A0EA81F",
+      "sizeBytes": 912,
+      "territoryId": 359
+    },
+    "(360) Halatali (Hard).json": {
+      "sha256": "74A0A48D68C9DB224D91A6AEEFBC60D48E7DDBD8EA6409D43170306E3A2009EE",
+      "sizeBytes": 11335,
+      "territoryId": 360
+    },
+    "(361) Hullbreaker Isle.json": {
+      "sha256": "4409CE4F63E616E70853243085A04EB8CEE514CAAE87747BB70E741E865F580F",
+      "sizeBytes": 36183,
+      "territoryId": 361
+    },
+    "(362) Brayflox's Longstop (Hard).json": {
+      "sha256": "3BDC0D4192C97AD8368C7B5282AAD1244C2C3ED51791249DE6CC8277EF0B4E2B",
+      "sizeBytes": 15545,
+      "territoryId": 362
+    },
+    "(363) The Lost City of Amdapor.json": {
+      "sha256": "857EC5E1BE646CDF00CE51028971C6E2BAB6554AFEB25333748C4FDAE322A5F2",
+      "sizeBytes": 13605,
+      "territoryId": 363
+    },
+    "(364) Thornmarch (Extreme).json": {
+      "sha256": "AFAE2676E545F4499BDAA7BBF3F4AFFB23116C96A1CE623B44B2E0F121374810",
+      "sizeBytes": 992,
+      "territoryId": 364
+    },
+    "(365) The Stone Vigil (Hard).json": {
+      "sha256": "BE86C1699F6A880E42DC34D3E6F562E42331E5EBD31297C357CE3222E2000CD0",
+      "sizeBytes": 15424,
+      "territoryId": 365
+    },
+    "(366) Battle on the Big Bridge.json": {
+      "sha256": "CD4CA4B96433CD1067FBF4B7E77E9F314791EB38C12063E8984BA70DCF10EED2",
+      "sizeBytes": 1419,
+      "territoryId": 366
+    },
+    "(367) The Sunken Temple of Qarn (Hard).json": {
+      "sha256": "345FC8F59601E62BCEC6BE9C44D60AD518D7E702DA4DA32DE15DD6469E9E2FC6",
+      "sizeBytes": 12288,
+      "territoryId": 367
+    },
+    "(368) A Relic Reborn the Chimera.json": {
+      "sha256": "1062C83D69EA16F3A41EEF945D3600395D824B6658DCA754ADE5756F93F4A036",
+      "sizeBytes": 681,
+      "territoryId": 368
+    },
+    "(369) A Relic Reborn the Hydra.json": {
+      "sha256": "F92C53A9BE0DB365E74CC8F2E4EBB3B9EB9B7B0A607618751B3E6D67D2EA088B",
+      "sizeBytes": 673,
+      "territoryId": 369
+    },
+    "(372) Syrcus Tower.json": {
+      "sha256": "8985FCA5D8960D801A8132D19BAD8F87AFD60CFA798867DEE522B823B2957B57",
+      "sizeBytes": 11317,
+      "territoryId": 372
+    },
+    "(373) The Tam–Tara Deepcroft (Hard).json": {
+      "sha256": "492283A2BC45133802E3A6B86393EAACD7EB88A8A226BF3E3693A1C6B0A61C4E",
+      "sizeBytes": 9772,
+      "territoryId": 373
+    },
+    "(374) The Striking Tree (Hard).json": {
+      "sha256": "9F2FBBF7ECCD83982C19708639398AB9C4B8C870B3A6FFFCCAB5EC0C606A1B50",
+      "sizeBytes": 907,
+      "territoryId": 374
+    },
+    "(375) The Striking Tree (Extreme).json": {
+      "sha256": "9F2FBBF7ECCD83982C19708639398AB9C4B8C870B3A6FFFCCAB5EC0C606A1B50",
+      "sizeBytes": 907,
+      "territoryId": 375
+    },
+    "(377) The Akh Afah Amphitheatre (Hard).json": {
+      "sha256": "53C99F99F11C6BA6F8D9745D7DCD1F2DF741A9AB8A8E68A941AD56428D987CAF",
+      "sizeBytes": 907,
+      "territoryId": 377
+    },
+    "(378) The Akh Afah Amphitheatre (Extreme).json": {
+      "sha256": "53C99F99F11C6BA6F8D9745D7DCD1F2DF741A9AB8A8E68A941AD56428D987CAF",
+      "sizeBytes": 907,
+      "territoryId": 378
+    },
+    "(380) The Second Coil of Bahamut (Savage) - Turn 1.json": {
+      "sha256": "B70D4B54A759474048D45B16356E0B314D86BB66A5E0ABCC3B19E40995986921",
+      "sizeBytes": 3051,
+      "territoryId": 380
+    },
+    "(381) The Second Coil of Bahamut (Savage) - Turn 2.json": {
+      "sha256": "09BC63C692ACCA5B90D1143E63B5D9942F4794F72B6282055129A0B18A613893",
+      "sizeBytes": 2257,
+      "territoryId": 381
+    },
+    "(382) The Second Coil of Bahamut (Savage) - Turn 3.json": {
+      "sha256": "2F39359E8E787BEF42F6A0C214023DA3B19F1F598D2A9BFC3F667341C2C089EF",
+      "sizeBytes": 3497,
+      "territoryId": 382
+    },
+    "(383) The Second Coil of Bahamut (Savage) - Turn 4.json": {
+      "sha256": "0382503DAC2C32BAE077749773FBBD56411B98249E01A7E70B4E4812289020B2",
+      "sizeBytes": 441,
+      "territoryId": 383
+    },
+    "(387) Sastasha (Hard).json": {
+      "sha256": "52D0931A02427E36B2397F2A9C89E0855E4167F484CBE82C36B0C0E97791FB55",
+      "sizeBytes": 7860,
+      "territoryId": 387
+    },
+    "(394) Urth's Fount.json": {
+      "sha256": "7E3007980579363350BEA80A433B34CCF5C0B52C6CF3C130C170AFF3DD3C395E",
+      "sizeBytes": 670,
+      "territoryId": 394
+    },
+    "(396) Battle in the Big Keep.json": {
+      "sha256": "E9F87527A5BFF40C3AA0C3A124C6BE2D986E49AFD05CCCEB3ABB169FCE17C6D0",
+      "sizeBytes": 991,
+      "territoryId": 396
+    },
+    "(420) Neverreap.json": {
+      "sha256": "57C9BD2BF4C0DD0BC218D3E0CD5DBC02FB91044A5269B3C64EB0D989579D84A8",
+      "sizeBytes": 15652,
+      "territoryId": 420
+    },
+    "(426) The Chrysalis.json": {
+      "sha256": "075C772EE236C18C5CC80AA05255A6343B0BB47AA9D83FF968A7B7C5003C04E3",
+      "sizeBytes": 670,
+      "territoryId": 426
+    },
+    "(430) The Fractal Continuum.json": {
+      "sha256": "9587DB917E9B597AC2199B7B84E0170DF7897A84ACAE9078AD01DBFE1AED39B4",
+      "sizeBytes": 12037,
+      "territoryId": 430
+    },
+    "(432) Thok ast Thok (Hard).json": {
+      "sha256": "489A7D420956A0FBC58C06EC4FBE39EA63650F49771D772D400A677F9DCC9DFA",
+      "sizeBytes": 1073,
+      "territoryId": 432
+    },
+    "(434) The Dusk Vigil.json": {
+      "sha256": "47B3AE9207D23FE0AC63EC26EC3A758D9C87C6E3A779357D718D803E1BC4AE5A",
+      "sizeBytes": 8119,
+      "territoryId": 434
+    },
+    "(436) The Limitless Blue (Hard).json": {
+      "sha256": "80504C47A9324BC584A23D5710602943E0B58747632C2E95DB3BC953EBDFC9E6",
+      "sizeBytes": 9348,
+      "territoryId": 436
+    },
+    "(437) The Singularity Reactor.json": {
+      "sha256": "267C7F3C363ABAE4E4DBB42599ED993E8054C050C7F3439AF28DF628DC076AB8",
+      "sizeBytes": 493,
+      "territoryId": 437
+    },
+    "(442) Alexander - The Fist of the Father.json": {
+      "sha256": "386A7A8151C0406F2D3DB70F028D2386B46904C3AE46C44B0F10016B63C236B9",
+      "sizeBytes": 1924,
+      "territoryId": 442
+    },
+    "(443) Alexander - The Cuff of the Father.json": {
+      "sha256": "6580FCC5C0CEE8DDE3CB2A3FCEC44531C0BBFCA7DDFEEFD5D36A44307CB82336",
+      "sizeBytes": 4313,
+      "territoryId": 443
+    },
+    "(444) Alexander - The Arm of the Father.json": {
+      "sha256": "1EB77230603B69E0BFB17DD29DD397951149438E76786EDB6ABFEF2F0B8CF127",
+      "sizeBytes": 3776,
+      "territoryId": 444
+    },
+    "(445) Alexander - The Burden of the Father.json": {
+      "sha256": "48FF57589F34DDEE1DCBB570340B5FE5B49BCE89A4FCB757A818C9B45A18ACB9",
+      "sizeBytes": 1309,
+      "territoryId": 445
+    },
+    "(446) Thok ast Thok (Extreme).json": {
+      "sha256": "9B23EF52DFAEEF5AC51CBA32EC4639AF6B17B9E34C96B5CA85D6B66CBF652154",
+      "sizeBytes": 1016,
+      "territoryId": 446
+    },
+    "(447) The Limitless Blue (Extreme).json": {
+      "sha256": "AD6908D479C2AF1F87BDDDA9EBFA8C3F20B9E207F6C75CB6F1DB185AD8CE7245",
+      "sizeBytes": 9433,
+      "territoryId": 447
+    },
+    "(448) The Minstrel's Ballad Thordan's Reign.json": {
+      "sha256": "E791A29A719197A277360EEAF0C09D14453440703ECC869EB3ECC00FA3280257",
+      "sizeBytes": 733,
+      "territoryId": 448
+    },
+    "(450) Alexander - The Cuff of the Father (Savage).json": {
+      "sha256": "1AAAD75B7B5110B8F007670C56133624C270F71694E48C60AC9FC74DC55B6262",
+      "sizeBytes": 528,
+      "territoryId": 450
+    },
+    "(451) Alexander - The arm of the Father (Savage).json": {
+      "sha256": "B06A332649D19068E8C62C9243381F637A1250C69AEA44F8125CE4A870EC76E3",
+      "sizeBytes": 760,
+      "territoryId": 451
+    },
+    "(510) Pharos Sirius (Hard).json": {
+      "sha256": "69F67D7FD7E9375D3E86C5C3246ACF682D4AD83A9AC5B053F8D9159822E77F34",
+      "sizeBytes": 7293,
+      "territoryId": 510
+    },
+    "(511) Saint Mocianne's Arboretum.json": {
+      "sha256": "BF09ABAB47E9CD8F5FCCFC8C69CB995BA984E79377A08779A47262C97BFC9C17",
+      "sizeBytes": 10325,
+      "territoryId": 511
+    },
+    "(517) Containment Bay S1T7.json": {
+      "sha256": "61206FE8B4A257B9A78C231EE8F181F150E079325396E409C2DECBC6F84F5AE9",
+      "sizeBytes": 823,
+      "territoryId": 517
+    },
+    "(519) The Lost City of Amdapor (Hard).json": {
+      "sha256": "A49E6DF14B1B6D96B983988D4A12771C69B342973EF2064C5EAFB30664E22899",
+      "sizeBytes": 9594,
+      "territoryId": 519
+    },
+    "(520) Alexander - The Fist of the Son.json": {
+      "sha256": "CD6742034776858C17379BA7D9106BBCC1B0DFE80C99A33E81C015C2E0E93C75",
+      "sizeBytes": 4006,
+      "territoryId": 520
+    },
+    "(521) Alexander - The Cuff of the Son.json": {
+      "sha256": "7464199BDDA1FA7DA80AAA6DE02E29A4A8F93F41D526D7952C9F60DE62BCFF7E",
+      "sizeBytes": 3355,
+      "territoryId": 521
+    },
+    "(522) Alexander - The Arm of the Son.json": {
+      "sha256": "87FA6F58ECEDA3D17178403B3E15AB0EFD0C853D28C33EA0E37AE9B89FBEB874",
+      "sizeBytes": 7712,
+      "territoryId": 522
+    },
+    "(523) Alexander - The Burden of the Son.json": {
+      "sha256": "A4F8DEE95BA0D23CB845FEEE5591A6D779B278B808F3C240D09B2BAEA09903A0",
+      "sizeBytes": 524,
+      "territoryId": 523
+    },
+    "(524) Containment Bay S1T7 (Extreme).json": {
+      "sha256": "6C8EDEB8A8D60864BBF08FE539FBC30CE966A53F0A3F261F419DD09A5D015DEC",
+      "sizeBytes": 780,
+      "territoryId": 524
+    },
+    "(537) Avoid Area of Effect Attacks.json": {
+      "sha256": "C56D33B182D8806AF99501B93D31EAA24C999F8E1C06F9A764C61A6BDD6FB61B",
+      "sizeBytes": 8588,
+      "territoryId": 537
+    },
+    "(538) Execute a Combo to Increase Enmity.json": {
+      "sha256": "16E354EE2100025CCA7278B7D69B7B92E9D6E5EA609AA491424E0FC109E83512",
+      "sizeBytes": 5084,
+      "territoryId": 538
+    },
+    "(539) Execute a Combo in Battle.json": {
+      "sha256": "D9FB40464599529CAC53F91D1EA2B38EDADC2FA3CFCEE09CC37A325940DE035C",
+      "sizeBytes": 4830,
+      "territoryId": 539
+    },
+    "(540) Accrue Enmity from Multiple Targets.json": {
+      "sha256": "2A1F4E0D07656CE3FC995372CF36BA2139A1DDAA916851039209E4D9C4CA9189",
+      "sizeBytes": 5076,
+      "territoryId": 540
+    },
+    "(541) Engage Multiple Targets.json": {
+      "sha256": "58E837DD121028F73CA678F3CA6631F460A4FC4802ADF1477BAA79F3FD680860",
+      "sizeBytes": 5076,
+      "territoryId": 541
+    },
+    "(542) Execute a Ranged Attack to Increase Enmity.json": {
+      "sha256": "2F7A41F64095C949D40DB55D29A4554B0865DD6BAAFC1A9221856D8294E3372D",
+      "sizeBytes": 5076,
+      "territoryId": 542
+    },
+    "(543) Engage Enemy Reinforcements.json": {
+      "sha256": "0B1CEF67260B579F6C736CE5CEB206C3DF25B6A3408CC24BF5EFCDC8BEB5880D",
+      "sizeBytes": 5076,
+      "territoryId": 543
+    },
+    "(544) Assist Allies in Defeating a Target.json": {
+      "sha256": "1D57B9A2102B66EB46D961DCB646D31F9EE1594F8ED42EF1BE682723A30D84CD",
+      "sizeBytes": 4824,
+      "territoryId": 544
+    },
+    "(545) Defeat an Occupied Target.json": {
+      "sha256": "34C267D202264058868326F4852CE2CC6BA11B25710E0532BFD27D696779BEC9",
+      "sizeBytes": 4824,
+      "territoryId": 545
+    },
+    "(546) Avoid Engaged Targets.json": {
+      "sha256": "CF6FDA387E5961972B4C020D3340E6D2ACBD3869CD2FB4228A09B9C34E4C43F4",
+      "sizeBytes": 4824,
+      "territoryId": 546
+    },
+    "(547) Engage Enemy Reinforcements.json": {
+      "sha256": "3FF06C85FD5C2DEE45B577A09C5A143874671969CAABDDCF67B4B14DCF16D485",
+      "sizeBytes": 4824,
+      "territoryId": 547
+    },
+    "(548) Interact with the Battlefield.json": {
+      "sha256": "7543E140D4BC89DA4EC2C8F14BFC3934BC6F63AE389B33E0A219757E6C905CDA",
+      "sizeBytes": 6139,
+      "territoryId": 548
+    },
+    "(549) Heal an Ally.json": {
+      "sha256": "7521001804B67F6CE9F13BAE4F7FCA5983EB5D589857E2F78C8007A76ADACF91",
+      "sizeBytes": 4826,
+      "territoryId": 549
+    },
+    "(550) Heal Multiple Allies.json": {
+      "sha256": "059466D54423BD297ABC8AC22EB32E1E0A066479EC5801A180AAFC1829BB46FE",
+      "sizeBytes": 4826,
+      "territoryId": 550
+    },
+    "(551) Avoid Engaged Targets.json": {
+      "sha256": "F74125D19CDB16BBCF8AF36D4F14F8577A30D3469309093B4B4B5DB278D3DF68",
+      "sizeBytes": 4823,
+      "territoryId": 551
+    },
+    "(552) Final Exercise.json": {
+      "sha256": "888BB8BB5372AB3152937B2DCD301FE88DA5F1046C7916D16EBB5660A6AFF013",
+      "sizeBytes": 7229,
+      "territoryId": 552
+    },
+    "(557) Hullbreaker Isle (Hard).json": {
+      "sha256": "2EB97B8DB76B5191B39159DED913BC1E5A8972F28BD0E1395FF66296A7CC9549",
+      "sizeBytes": 8192,
+      "territoryId": 557
+    },
+    "(559) The Final Steps of Faith.json": {
+      "sha256": "F9B0FB2EA0802F49F98175AC3763B50F5D2CC349DAEE3C03CF1920F010265FD9",
+      "sizeBytes": 454,
+      "territoryId": 559
+    },
+    "(566) The Minstrel's Ballad Nidhogg's Rage.json": {
+      "sha256": "1C607947992EEE8041F01186E75649EB20A7B5188FECB00FABC6CA1F2FE5DEE7",
+      "sizeBytes": 733,
+      "territoryId": 566
+    },
+    "(576) Containment Bay P1T6.json": {
+      "sha256": "B81EF2BF8C577613853FC86E22B49EB0B3C72078583B0C8D55C836391AF79599",
+      "sizeBytes": 1546,
+      "territoryId": 576
+    },
+    "(577) Containment Bay P1T6 (Extreme).json": {
+      "sha256": "1D51DF05CD9612EEA988DC37D9EC374043FCD75C04757E70B092CFFC4F9965ED",
+      "sizeBytes": 1461,
+      "territoryId": 577
+    },
+    "(578) The Great Gubal Library (Hard).json": {
+      "sha256": "47092101795E61882BAF2F56898586B7425178EEAB06EF77EB94F5A20DE67761",
+      "sizeBytes": 6283,
+      "territoryId": 578
+    },
+    "(580) Alexander - The Eyes of the Creator.json": {
+      "sha256": "9A012D9C1109505BEDF3E66696A7E67C9A9B6F7425402FC32262B0993E9A92A3",
+      "sizeBytes": 3365,
+      "territoryId": 580
+    },
+    "(581) Alexander - The Breath of the Creator.json": {
+      "sha256": "AB56CEC344A7450DCCC972AA36D2B4531015A894614990FB61015B21384A7137",
+      "sizeBytes": 4403,
+      "territoryId": 581
+    },
+    "(582) Alexander - The Heart of the Creator.json": {
+      "sha256": "F9DD4458C1B1E8934C23F8BFA7C9926C4891E262937121B11BCE78CE76FB6376",
+      "sizeBytes": 2837,
+      "territoryId": 582
+    },
+    "(583) Alexander - The Soul of the Creator.json": {
+      "sha256": "287877091F3410EE8E8215C012DDAFCFEB460013C7C7EAAA88E6F052BBF0C5A5",
+      "sizeBytes": 520,
+      "territoryId": 583
+    },
+    "(584) Alexander - The Eyes of the Creator (Savage).json": {
+      "sha256": "6D216B0947668CC8F658A8CDBEBAAFFE7C7B50B1199BB0CB795413F344580CCC",
+      "sizeBytes": 1796,
+      "territoryId": 584
+    },
+    "(616) Shisui of the Violet Tides.json": {
+      "sha256": "C89A8C49449E13CECC22CF06EB8859611C880BF95F72AD7631853E36759BA73A",
+      "sizeBytes": 6078,
+      "territoryId": 616
+    },
+    "(617) Sohm Al (Hard).json": {
+      "sha256": "25337EA021A1A7EFB6AE0E431F7C8DAEE8481FFC8B0D110BB12B714A75900020",
+      "sizeBytes": 3044,
+      "territoryId": 617
+    },
+    "(637) Containment Bay Z1T9.json": {
+      "sha256": "3EA9A0442E1B8DC386EF54CBAD08ED67F91AF139BEC5D501D734C9810C8B0F8E",
+      "sizeBytes": 1415,
+      "territoryId": 637
+    },
+    "(638) Containment Bay Z1T9 (Extreme).json": {
+      "sha256": "23628E96007E425F4CC1D7219A3234FF8125C450876B9F0596B26419CE781692",
+      "sizeBytes": 728,
+      "territoryId": 638
+    },
+    "(662) Kugane Castle.json": {
+      "sha256": "35114812F1CC67B5800FB85A18B723C9F0D5DC795230535A7A5DC65F95DBA062",
+      "sizeBytes": 10299,
+      "territoryId": 662
+    },
+    "(663) The Temple of the Fist.json": {
+      "sha256": "36526C72B7A6495C984FA1D7542CE7E9B8976A5245340EA6C86DFC2D9C52F601",
+      "sizeBytes": 7967,
+      "territoryId": 663
+    },
+    "(674) The Pool of Tribute.json": {
+      "sha256": "545F49FEF3EE42122AE0ADD34356FD7888A60CF279B6925177A904A81F79A00F",
+      "sizeBytes": 452,
+      "territoryId": 674
+    },
+    "(693) Deltascape V3.0.json": {
+      "sha256": "56A30B8133CEC28059537333E5C4BD610DCC201E9C0AAAB3F628DFDC439C3C60",
+      "sizeBytes": 1300,
+      "territoryId": 693
+    },
+    "(719) Emanation.json": {
+      "sha256": "495A6C7B3537B38DA6871A7CA1BA2B6C5B439E4E532FCB9F9769721CDA59A8FC",
+      "sizeBytes": 448,
+      "territoryId": 719
+    },
+    "(720) Emanation (Extreme).json": {
+      "sha256": "BA817BF648818FE3E03B472A4F2E26357CDC5659E5743164DB7D7D5C70496EC6",
+      "sizeBytes": 824,
+      "territoryId": 720
+    },
+    "(742) Hells' Lid.json": {
+      "sha256": "C531CF80FCFCF99AE65F6C5E22EE9790D430F412CE2FBCC28F8F0AF4E888C279",
+      "sizeBytes": 8313,
+      "territoryId": 742
+    },
+    "(743) the Fractal Continuum (Hard).json": {
+      "sha256": "483B8A097AB52319DC352B98E498F95AC7BE1CFCFA7E2255B8B7BC397E31853E",
+      "sizeBytes": 10751,
+      "territoryId": 743
+    },
+    "(748) Sigmascape V1.0.json": {
+      "sha256": "FAFA73CBE3019C1AF063EF4115EAEE9EC0C9A50189511260D2AB373EEDAEBEED",
+      "sizeBytes": 492,
+      "territoryId": 748
+    },
+    "(750) Sigmascape V3.0.json": {
+      "sha256": "E90CF840D8D95A2B596251F6C0BBB89A925D72AB57A962266BA9E0273F7A3402",
+      "sizeBytes": 394,
+      "territoryId": 750
+    },
+    "(761) The Great Hunt.json": {
+      "sha256": "31DD90772277518EAB77B34C8BB07F03E7D1A68EE6B8E16B40F6F35CCE3423B0",
+      "sizeBytes": 1001,
+      "territoryId": 761
+    },
+    "(762) The Great Hunt (Extreme).json": {
+      "sha256": "922624FFDE0B6910EC29B9364F1F41610A5FA96959C0C25DA1558AEEC144E6B5",
+      "sizeBytes": 1009,
+      "territoryId": 762
+    },
+    "(768) The Swallow's Compass.json": {
+      "sha256": "5C7FFA4402A59B3E4E51A74663752ECC36813F5DEF7FDCA3D483815F526FF59C",
+      "sizeBytes": 9083,
+      "territoryId": 768
+    },
+    "(788) 「W2W-まとめ」 Saint Mocianne's Arboretum (Hard).json": {
+      "sha256": "FC6443034B319E0180DD00B9A9D9DE256303B959845C1ABA1B2B3E1BFCD4C194",
+      "sizeBytes": 8796,
+      "territoryId": 788
+    },
+    "(798) Alphascape V1.0.json": {
+      "sha256": "2685093482D8431E6E52F519565DB0A70F8A6CFD61A7526586709AFAFEB06EB7",
+      "sizeBytes": 495,
+      "territoryId": 798
+    },
+    "(806) Kugane Ohashi.json": {
+      "sha256": "1EDF971320BE20C2EAF8787B865FBE9744C7D1D8F1FFEA1AF37513B21B5BF926",
+      "sizeBytes": 935,
+      "territoryId": 806
+    },
+    "(821) Dohn Mheg.json": {
+      "sha256": "03FD9BA1CF5A6AF3EE7E9308A07BC38F667CB99DFDB72CB1B577CB4E74D07669",
+      "sizeBytes": 5929,
+      "territoryId": 821
+    },
+    "(821) 「Other - タンク以外」 Dohn Mheg.json": {
+      "sha256": "21229E7E8FD1AEFDD4EC40C0D0B6A775B710E5915C3A59BCD4259F63F858AAA2",
+      "sizeBytes": 22068,
+      "territoryId": 821
+    },
+    "(821) 「Tank W2W - タンクまとめ」 Dohn Mheg.json": {
+      "sha256": "461D6D55970E330477E9C07A4E2F26B8DF230CA2D296748C23056D75084BE4C5",
+      "sizeBytes": 17920,
+      "territoryId": 821
+    },
+    "(822) Mt. Gulg.json": {
+      "sha256": "10C283E0DE7C84F0E2B78A0CF3E8891C401ABC119E26959B40F8EECC37681B88",
+      "sizeBytes": 3736,
+      "territoryId": 822
+    },
+    "(822) 「Other - タンク以外」 Mt. Gulg.json": {
+      "sha256": "7A81618C642A5729D2ACB73114FCA79592177D06C873F1F285B78C89B0A7D0C9",
+      "sizeBytes": 21428,
+      "territoryId": 822
+    },
+    "(822) 「Tank W2W - タンクまとめ」 Mt. Gulg.json": {
+      "sha256": "4BA30210839241BF3E174EFCC0CFD203C237FE63E7DB1838A0898DEE3E1D407E",
+      "sizeBytes": 22601,
+      "territoryId": 822
+    },
+    "(823) The Qitana Ravel.json": {
+      "sha256": "43F404EE7C3D1867473B14EFD88B5FD6F566D6151D3AF73E82554BF60813E4B2",
+      "sizeBytes": 3833,
+      "territoryId": 823
+    },
+    "(823) 「Other - タンク以外」 The Qitana Ravel.json": {
+      "sha256": "6A089283F6943877D796686425FA0984B969A24A475C353E01DBD97597BF99F5",
+      "sizeBytes": 21002,
+      "territoryId": 823
+    },
+    "(823) 「Tank W2W - タンクまとめ」 The Qitana Ravel.json": {
+      "sha256": "D5A109F93695FC807ED2FAA788E58EB92B0A57A56BF58C57159FF97CA9731A13",
+      "sizeBytes": 19148,
+      "territoryId": 823
+    },
+    "(824) The Wreath of Snakes.json": {
+      "sha256": "9F1580311EE801509AF6B07F436727538F29009FF461CD8DA397AB534B364760",
+      "sizeBytes": 724,
+      "territoryId": 824
+    },
+    "(825) The Wreath of Snakes (Extreme).json": {
+      "sha256": "6C2921EC549F792C32E21DAFE48B4AA438C98E4BD51A8B732E3B18EF4E06B1C8",
+      "sizeBytes": 413,
+      "territoryId": 825
+    },
+    "(836) Malikah's Well.json": {
+      "sha256": "D5EFFEDDF79B7AB794D13B29FD7383182D09788CCA474AD2493805B6E179E53F",
+      "sizeBytes": 7642,
+      "territoryId": 836
+    },
+    "(836) 「Other - タンク以外」 Malikah's Well.json": {
+      "sha256": "904AA79DF9F341730DCFF5E0F783B0297B4FE99BB79221049EF0A6F7DA5F67FE",
+      "sizeBytes": 21870,
+      "territoryId": 836
+    },
+    "(836) 「Tank W2W - タンクまとめ」 Malikah's Well.json": {
+      "sha256": "8F154A7B9766B07DC66C9BE4F227A98E225B319D0739EBFC9E773B6659A8201F",
+      "sizeBytes": 17179,
+      "territoryId": 836
+    },
+    "(837) Holminster Switch.json": {
+      "sha256": "AA64176208511819BD9334AD1D0C9EB6E08F827B327AE09A087B7D7050EB0B86",
+      "sizeBytes": 2229,
+      "territoryId": 837
+    },
+    "(837) 「Other - タンク以外」 Holminster Switch.json": {
+      "sha256": "8400FF3C5021FD28A99B44930CB5461600DFDCE25E4A3EFA57FBB594C542F105",
+      "sizeBytes": 20332,
+      "territoryId": 837
+    },
+    "(837) 「Tank W2W - タンクまとめ」 Holminster Switch.json": {
+      "sha256": "09F13CB9540379E5910150275E87346B0DB5C2A59FD49F81A2B9ED8346798A78",
+      "sizeBytes": 14151,
+      "territoryId": 837
+    },
+    "(838) Amaurot.json": {
+      "sha256": "4AF6107D33109B4AB331E613A4A861FF2E248373FB4D1A2924298A81B7EE9849",
+      "sizeBytes": 6290,
+      "territoryId": 838
+    },
+    "(840) The Twinning.json": {
+      "sha256": "022AB05D4E08DB1353B650CC30A5BD587E92537622F3066D19C1F8CD17D22CDE",
+      "sizeBytes": 12423,
+      "territoryId": 840
+    },
+    "(841) Akadaemia Anyder.json": {
+      "sha256": "A5CAEE6FC82676C51186B3EACD273ED78BEF8D7BBDED8685B542C65EBE220830",
+      "sizeBytes": 10635,
+      "territoryId": 841
+    },
+    "(845) The Dancing Plague.json": {
+      "sha256": "AC6871770E9E3380E2517BAA5916C28382C352C4C0CBFF134314E64AF3425164",
+      "sizeBytes": 450,
+      "territoryId": 845
+    },
+    "(846) The Crown of the Immaculate.json": {
+      "sha256": "013F6B0243A88C52F56BAE605EC64E4D78859B02B301D6279EBD05E850FD4C3B",
+      "sizeBytes": 449,
+      "territoryId": 846
+    },
+    "(847) The Dying Gasp.json": {
+      "sha256": "0B5EF2DACF11E3902BEA7ADA3EE835ED8C5AF7C4C8C834C11257E145A868A0DB",
+      "sizeBytes": 333,
+      "territoryId": 847
+    },
+    "(884) The Grand Cosmos.json": {
+      "sha256": "2921A501FB3449B0478FBCAD5EC3E7CC13AE4CE394CB3F40F1D071E7564B2558",
+      "sizeBytes": 3721,
+      "territoryId": 884
+    },
+    "(897) Cinder Drift.json": {
+      "sha256": "C085846F18B8D4470EF1830452D014FAFE09E293DD412C0759C8684934A86869",
+      "sizeBytes": 724,
+      "territoryId": 897
+    },
+    "(898) Anamnesis Anyder.json": {
+      "sha256": "8C08C5474593140009BC6EEBC3FE0AF3488D33C780CD907C58D69B78559CAEBB",
+      "sizeBytes": 5950,
+      "territoryId": 898
+    },
+    "(916) The Heroes' Gauntlet.json": {
+      "sha256": "8AA9CA46B35C8A0910922F4EFAC5C7AA5D9B425B50268F4FFDAAF89D4BEFBE20",
+      "sizeBytes": 3759,
+      "territoryId": 916
+    },
+    "(933) Matoya's Relict.json": {
+      "sha256": "4A46B9AAAED9A262D13B45A74B8AAE06DC6EB0EDE256BDF9D0D4BEFB0B4DDA1C",
+      "sizeBytes": 14005,
+      "territoryId": 933
+    },
+    "(938) Paglth'an.json": {
+      "sha256": "1AFED0D80F8095A992418F0A887BF09C06C6DD0CDAF40E4A9A597331EE5E049A",
+      "sizeBytes": 6557,
+      "territoryId": 938
+    },
+    "(943) Eden's Promise Litany.json": {
+      "sha256": "8084DBE0C23873954E3C1BD09A3F6F8B364CFD060216F1E7B68DA63C7033BDE2",
+      "sizeBytes": 397,
+      "territoryId": 943
+    },
+    "(952) The Tower of Zot.json": {
+      "sha256": "B4C4B428B61D9712B6D158FCE367BA68D0B2D4BDC71DBCFA21AE0D507EBA2F9B",
+      "sizeBytes": 11730,
+      "territoryId": 952
+    },
+    "(952) 「Other - タンク以外」 The Tower of Zot.json": {
+      "sha256": "0121F19C048CA31AD1AD38376A2BCA2D688B59D5A297D254D09B64F222160493",
+      "sizeBytes": 26704,
+      "territoryId": 952
+    },
+    "(952) 「Tank W2W - タンクまとめ」 The Tower of Zot.json": {
+      "sha256": "3EB6DE6953F3BADD4F92AA0606882682BDB8B64667FE33149F8874CD9A941AF8",
+      "sizeBytes": 20046,
+      "territoryId": 952
+    },
+    "(969) The Tower of Babil.json": {
+      "sha256": "AC8B8A76777531478C3CB5400EF90DDB9F79EA41979BD658D57BA2D72E5874F2",
+      "sizeBytes": 11973,
+      "territoryId": 969
+    },
+    "(969) 「Other - タンク以外」 The Tower of Babil.json": {
+      "sha256": "00F2F795D8211BA4C6C0AF6EA0D49C3522862635632420628B068C1C909ED8B5",
+      "sizeBytes": 20843,
+      "territoryId": 969
+    },
+    "(969) 「Tank W2W - タンクまとめ」 The Tower of Babil.json": {
+      "sha256": "3B06724D535AC45EA1E36330A28A7B01D619FFDE7839573A9A409813D6D1436A",
+      "sizeBytes": 21618,
+      "territoryId": 969
+    },
+    "(970) Vanaspati.json": {
+      "sha256": "513641FD94C4EBE1A165D96DA5FB74E858BE944979761D6433BC6E5035F10CBD",
+      "sizeBytes": 3734,
+      "territoryId": 970
+    },
+    "(970) 「Other - タンク以外」 Vanaspati.json": {
+      "sha256": "345DFB828DA7DDA6A03C228EC12B884AE2E98494EE1EC2A4DB616DB3621697F9",
+      "sizeBytes": 15645,
+      "territoryId": 970
+    },
+    "(970) 「Tank W2W - タンクまとめ」 Vanaspati.json": {
+      "sha256": "5BE792FAAC0D7B39764F1B3BE472A778140332E0EAF2A198318672C72DE665C7",
+      "sizeBytes": 16062,
+      "territoryId": 970
+    },
+    "(973) The Dead Ends.json": {
+      "sha256": "985514D71CC0A4BD64B7A58464611A2A22420C83773040B607CD5719214D2ECF",
+      "sizeBytes": 5510,
+      "territoryId": 973
+    },
+    "(974) Ktisis Hyperboreia.json": {
+      "sha256": "36F22147E22944F6249652B1856B38A2F16013A8E201539E94A3739E48FB07E3",
+      "sizeBytes": 13107,
+      "territoryId": 974
+    },
+    "(974) 「Other - タンク以外」 Ktisis Hyperboreia.json": {
+      "sha256": "977E54360D3C997DAD1ED9C3D6C7EDD0434EB81E87BED970A123725DF47C5F7E",
+      "sizeBytes": 24663,
+      "territoryId": 974
+    },
+    "(974) 「Tank W2W - タンクまとめ」 Ktisis Hyperboreia.json": {
+      "sha256": "3274FABF8889A40E9DFDA3492B8FD87AFF43882251B34358D8A58B11BA44D4E9",
+      "sizeBytes": 24080,
+      "territoryId": 974
+    },
+    "(976) Smileton.json": {
+      "sha256": "6586E8526ECB09909C40E3A69D3667C651050F83E65A666BE981DF2146BDAB28",
+      "sizeBytes": 12507,
+      "territoryId": 976
+    },
+    "(978) The Aitiascope.json": {
+      "sha256": "0EEFE819DE7B34E634D1832D5AC4E58A99D9AF3AE81969F1814D3E4341A4B40F",
+      "sizeBytes": 4556,
+      "territoryId": 978
+    },
+    "(978) 「Other - タンク以外」 The Aitiascope.json": {
+      "sha256": "195816861237E39977D9B44BD5AFC4939480732514D96DCA18CA40E67745D9BF",
+      "sizeBytes": 19988,
+      "territoryId": 978
+    },
+    "(978) 「Tank W2W - タンクまとめ」 The Aitiascope.json": {
+      "sha256": "A4AF6D80437CE45AF501A12F473C7EE80AEF9DEFD4F519BA0A3DDC1F3992C0A3",
+      "sizeBytes": 20336,
+      "territoryId": 978
+    },
+    "(986) The Stigma Dreamscape.json": {
+      "sha256": "71646CF0FF1AD744FCED8680B3E98D287A36C63CFBA21838CE2D1D21A60978EF",
+      "sizeBytes": 12766,
+      "territoryId": 986
+    },
+    "(993) The Minstrel's Ballad Zodiark's Fall.json": {
+      "sha256": "09336166314E10515DF6AC318FD7CD614B75D9646E25AC25BC80766E9468964C",
+      "sizeBytes": 724,
+      "territoryId": 993
+    },
+    "(995) The Mothercrystal.json": {
+      "sha256": "8EA132CF0BF50460509E1B0AC7884C10E9DC273BABE1C403E0A958374E2FAD10",
+      "sizeBytes": 823,
+      "territoryId": 995
+    }
+  }
+}
